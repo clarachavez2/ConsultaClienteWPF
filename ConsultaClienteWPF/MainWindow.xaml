@@ -1,0 +1,20 @@
+﻿<Window x:Class="ConsultaClienteWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Consulta de Alumnos" Height="400" Width="600">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Button x:Name="btnCargar" Content="Cargar Alumnos"
+                Width="150" Height="30" Margin="5"
+                Click="btnCargar_Click"/>
+
+        <DataGrid x:Name="dgAlumnos" Grid.Row="1"
+                  AutoGenerateColumns="True"
+                  Margin="5" SelectionChanged="dgAlumnos_SelectionChanged"/>
+    </Grid>
+</Window>
